@@ -1,3 +1,0 @@
-/home/asafiul/Projects/postgres_learning/build/CMakeFiles/app.dir
-/home/asafiul/Projects/postgres_learning/build/CMakeFiles/edit_cache.dir
-/home/asafiul/Projects/postgres_learning/build/CMakeFiles/rebuild_cache.dir
